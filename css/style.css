@@ -1,0 +1,76 @@
+/* Estilos básicos para el simulador */
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: sans-serif;
+    max-width: 720px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr) 1fr;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+form input, form button, button {
+    padding: 6px;
+    font-size: 14px;
+}
+
+button {
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+#msg {
+    min-height: 1em;
+    margin-top: 8px;
+    font-weight: bold;
+    color: #0a0;
+}
+
+#msg.error {
+    color: #b00;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 6px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#resumen {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* Botón eliminar */
+.btn-del {
+    background: #ffeded;
+    border: 1px solid #e88;
+    color: #a00;
+    border-radius: 4px;
+}
+.btn-del:hover {
+    background: #ffe3e3;
+}
